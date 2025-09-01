@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">KABUPATEN SLEMAN</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+              <a class="nav-link active" href="#deskripsi">
+                <i class="bi bi-info-circle"></i> Deskripsi
+              </a>
+            </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#penduduk">Jumlah Penduduk</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#kecamatan">Kecamatan</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#website">Website</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#gambar">Gambar</a>
+        </li>
+        
+      </ul>
+          </div>
+  </div>
+</nav>
+    <main class="container mt-3">
+        <div class="alert alert-primary" role="alert">
+  <h3>Kabupaten Sleman</h3>
+  <h5>Daerah Istimewa Yogyakarta</h5>
+</div>
+<div class="card" id="deskripsi">
+        <div class="card-header">
+          <i class="bi bi-info-circle"></i> Deskripsi
+        </div>
+        <div class="card-body">
+        <p class="card-text">Kabupaten Sleman adalah salah satu dari lima kabupaten/kota yang ada di Daerah Istimewa Yogyakarta (DIY). Ibu kotanya terletak di Kapanewon Sleman. Kabupaten ini memiliki luas wilayah sekitar 574,82 km² dengan jumlah penduduk lebih dari 1,15 juta jiwa pada tahun 2023. Letaknya berada di bagian utara Kota Yogyakarta dan menjadi kawasan penyangga utama perkembangan ibu kota provinsi. Secara administratif, Sleman terbagi ke dalam 17 kapanewon (kecamatan) dan 86 kalurahan (desa) dengan lebih dari seribu dusun.</p>
+        <p> Dari sisi geografis, bagian utara Sleman merupakan kawasan pegunungan yang mencakup wilayah Gunung Merapi, gunung api aktif yang menjadi ikon sekaligus ancaman bagi penduduk sekitar. Sementara itu, bagian selatannya berupa dataran rendah yang subur sehingga cocok untuk pertanian. Beberapa sungai besar seperti Kali Progo, Kali Code, Kali Opak, dan Kali Kuning mengalir melewati wilayah ini. Iklim yang berlaku adalah iklim muson tropis dengan curah hujan tahunan rata-rata sekitar 2.200 mm dan suhu berkisar antara 22–30 °C.</p>
+        <p>Sektor pertanian menjadi salah satu tulang punggung ekonomi masyarakat Sleman. Hasil pertanian yang khas dan terkenal dari wilayah ini adalah buah salak pondoh yang juga ditetapkan sebagai flora identitas kabupaten. Seiring berkembangnya waktu, Sleman juga tumbuh menjadi wilayah urban dengan munculnya pusat perbelanjaan, hotel, serta kawasan pemukiman baru. Selain itu, Sleman dikenal sebagai pusat pendidikan karena di wilayahnya terdapat berbagai perguruan tinggi besar, seperti Universitas Gadjah Mada, Universitas Negeri Yogyakarta, Universitas Islam Indonesia, hingga Universitas Sanata Dharma.</p>
+        <p>Kabupaten Sleman juga kaya akan budaya dan tradisi lokal. Berbagai kesenian rakyat seperti jathilan, tari tradisional, serta batik khas Sleman masih dilestarikan hingga kini. Tradisi tahunan seperti merti dusun dan wiwitan (selamatan panen) memperlihatkan kuatnya ikatan sosial budaya masyarakat. Dari sisi kuliner, Sleman dikenal dengan ayam goreng Kalasan dan keripik belut dari Godean. Keberadaan berbagai candi, kawasan lereng Merapi, serta tradisi lokal menjadikan Sleman tidak hanya penting dari sisi ekonomi dan pendidikan, tetapi juga sebagai destinasi wisata budaya dan alam yang menarik di Yogyakarta.</p>
+  </div>
+</div>
+
+<!--Popolasi-->
+<div class="card" id="penduduk">
+  <div class="card-header">
+    Penduduk
+  </div>
+  <div class="card-body">
+        <table class="table table-success table-striped"> 
+            <tr>
+                <th>No</th>
+                <th>Jenis Kelamin</th>
+                <th>Jumlah</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Laki-laki</td>
+                <td>662.281 jiwa</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Perempuan</td>
+                <td>651.353 jiwa</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Total</td>
+                <td>1.313.634 jiwa</td>
+            </tr>
+        </table>
+  </div>
+</div>
+
+<!-- kecamatan -->
+<div class="card mt-3" id="kecamatan">
+    <div class="card-header">
+        Kecamatan
+    </div>
+    <div class="card-body">
+        <ol>
+            <li>Moyudan</li>
+            <li>Minggir</li>
+            <li>Seyegan</li>
+            <li>Godean</li>
+            <li>Gamping</li>
+            <li>Mlati</li>
+            <li>Depok</li>
+            <li>Berbah</li>
+            <li>Prambanan</li>
+            <li>Kalasan</li>
+            <li>Ngemplak</li>
+            <li>Ngaglik</li>
+            <li>Sleman</li>
+            <li>Tempel</li>
+            <li>Turi</li>
+            <li>Pakem</li>
+            <li>Cangkringan</li>
+        </ol>
+    </div>
+</div>
+
+<!-- Link Website -->
+<div class="card mt-3" id="website">
+    <div class="card-header">
+        Website
+    </div>
+    <div class="card-body">
+        <a href="https://slemankab.go.id/" target="_blank" rel="noopener noreferrer">
+            https://slemankab.go.id/
+        </a>
+    </div>
+</div>
+
+<!-- Gambar -->
+      <div class="card mt-3" id="gambar">
+  <div class="card-header">
+    <i class="bi bi-image"></i> Gambar dan Video
+  </div>
+  <div class="card-body">
+    <h4 class="mb-3">SLEMAN SEMBADA - Kota Yogyakarta</h4>
+    
+    <div class="row">
+      <!-- Gambar -->
+      <div class="col-md-6 mb-4">
+        <div class="position-relative">
+          <img src="wisata-sleman-1024x576.jpg" alt="Pemandangan Sleman" class="img-fluid rounded shadow" style="width: 100%; height: 300px; object-fit: cover;">
+        </div>
+      </div>
+      
+      <!-- Video -->
+      <div class="col-md-6">
+        <div class="ratio ratio-16x9 shadow rounded">
+          <iframe src="https://www.youtube.com/embed/W3CcL1OHL3A?si=dM3COg2TdHlF2kV9" 
+                  title="YouTube video player" frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
